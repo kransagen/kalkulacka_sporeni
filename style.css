@@ -1,0 +1,22 @@
+body {
+  background-color: #f4f6f4;
+}
+
+.card-header {
+  background-color: #d1e7dd;
+  font-weight: bold;
+}
+
+#shrnuti {
+  font-size: 1.1rem;
+}
+
+.footer-odkaz {
+  color: #adb5bd;
+  text-decoration: none;
+}
+
+.footer-odkaz:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
