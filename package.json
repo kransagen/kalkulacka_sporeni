@@ -1,0 +1,12 @@
+{
+  "name": "kalkulacka_sporeni",
+  "version": "1.0.0",
+  "description": "Školní projekt - kalkulačka spoření (Bootstrap 5 + TypeScript)",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
